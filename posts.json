@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Morning Bliss",
+    "author": "Alice",
+    "date": "2025-10-04",
+    "content": "Watching the sunrise reminded me that every day is a fresh start.",
+    "anonymous": false
+  },
+  {
+    "title": "Nature Walk",
+    "author": "",
+    "date": "2025-09-30",
+    "content": "A walk in the park today — the rustling leaves soothed my mind.",
+    "anonymous": true
+  }
+]
